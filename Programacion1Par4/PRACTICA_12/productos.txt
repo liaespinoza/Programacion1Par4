@@ -1,0 +1,3 @@
+Manzana 5
+Pera 2
+Naranja 3.5

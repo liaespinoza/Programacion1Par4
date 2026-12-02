@@ -1,0 +1,3 @@
+Hola mundo
+Estoy aprendiendo C++
+Archivos de texto
